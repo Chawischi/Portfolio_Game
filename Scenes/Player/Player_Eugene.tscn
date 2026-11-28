@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://brbsjvgxs5il6" path="res://Sprites/player/Eugene_Sprite_run.png" id="8_lhdhw"]
 [ext_resource type="Texture2D" uid="uid://brqf6l2ulyl5b" path="res://Sprites/player/Eugene_Sprite_collapsed.png" id="9_nrg7a"]
 [ext_resource type="Texture2D" uid="uid://dbkrbq5585yfb" path="res://Sprites/player/Eugene_Sprite_crash_urna.png" id="10_i2i17"]
+[ext_resource type="Texture2D" uid="uid://fo8of0pv8wsa" path="res://Sprites/player/Eugene_Sprite_collapsed_flower.png" id="10_jadaj"]
 [ext_resource type="Texture2D" uid="uid://y8i8hkg8gcq7" path="res://Sprites/player/Eugene_Sprite_honor.png" id="12_jadaj"]
 [ext_resource type="Texture2D" uid="uid://x04sk8nfsvrw" path="res://Sprites/player/Eugene_Sprite_honor_gray.png" id="13_ybejm"]
 [ext_resource type="Texture2D" uid="uid://c4687kkjgenyl" path="res://Sprites/player/Eugene_Sprite_idle_flower.png" id="15_nqtph"]
@@ -171,35 +172,35 @@ atlas = ExtResource("9_nrg7a")
 region = Rect2(224, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uj333"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_emj70"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(32, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3bv1n"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(64, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vjgbf"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(96, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5xv52"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(128, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3fivl"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(160, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ad0mj"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(192, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jyf8e"]
-atlas = ExtResource("9_nrg7a")
+atlas = ExtResource("10_jadaj")
 region = Rect2(224, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_udenk"]
@@ -746,7 +747,7 @@ shape = SubResource("RectangleShape2D_flf07")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player_Eugene" unique_id=1735654037]
 z_index = 1
 sprite_frames = SubResource("SpriteFrames_fshgd")
-animation = &"run"
+animation = &"collapsed_flower"
 
 [node name="RayRight" type="RayCast2D" parent="Player_Eugene" unique_id=904558287]
 target_position = Vector2(8, 0)
