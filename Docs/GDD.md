@@ -5,7 +5,7 @@
 |---|---|
 | **Aluno** | Felipe da Silva Chawischi |
 | **E-mail** | felipe.chawischi@catolica.edu |
-| **Status** | Versão final (v1.0.0) |
+| **Status** | Versão final (v1.0.1) |
 | **Versão** | v1.3 |
 | **Última atualização** | Novembro/2026 |
 
@@ -37,7 +37,7 @@ Jogadores casuais e intermediários, principalmente entre adolescentes e adultos
 
 | Item | Link |
 |---|---|
-| Build jogável | [itch.io](https://f3lic.itch.io/one-last-climb) (Windows e Linux) \| GitHub Releases: v1.0.0 |
+| Build jogável | [itch.io](https://f3lic.itch.io/one-last-climb) (Windows e Linux) \| GitHub Releases: v1.0.1 |
 | Repositório | https://github.com/Chawischi/Portfolio_Game |
 | Instruções de execução | Godot 4.6.1 \| Windows 10+ ou Linux \| Teclado e Controle |
 
