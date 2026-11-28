@@ -6,7 +6,7 @@
 | **Aluno** | Felipe da Silva Chawischi |
 | **E-mail** | felipe.chawischi@catolica.edu |
 | **Status** | Versão final |
-| **Versão** | Jogo v1.0.0 · GDD v1.3 |
+| **Versão** | Jogo v1.0.1 · GDD v1.3 |
 | **Última atualização** | 08/11/2026 |
 
 ---
@@ -39,7 +39,7 @@ Existem **dois finais**, e o que o jogador vê depende das flores que coletou pe
 | **Engine** | Godot 4.6.1 |
 | **Plataformas** | PC (Windows e Linux) · download via itch.io |
 | **Controles** | Teclado e Controle |
-| **Status** | Versão final (v1.0.0) |
+| **Status** | Versão final (v1.0.1) |
 
 ---
 
