@@ -593,10 +593,10 @@ spike_texture = ExtResource("7_d6krs")
 spike_count = 6
 
 [node name="Spikes82" parent="PastaSpikes" unique_id=110939620 instance=ExtResource("6_6ss5b")]
-position = Vector2(310, 456)
+position = Vector2(310, 464)
 rotation = -1.5707964
 spike_texture = ExtResource("7_d6krs")
-spike_count = 10
+spike_count = 12
 
 [node name="Spikes12" parent="PastaSpikes" unique_id=501567417 instance=ExtResource("6_6ss5b")]
 position = Vector2(70, 360)

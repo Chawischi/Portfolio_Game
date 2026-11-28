@@ -304,10 +304,10 @@ spike_texture = ExtResource("7_gp87a")
 spike_count = 2
 
 [node name="Spikes27" parent="PastaSpikes" unique_id=1529749114 instance=ExtResource("6_qyef2")]
-position = Vector2(226, 212)
+position = Vector2(226, 208)
 rotation = 1.5707964
 spike_texture = ExtResource("7_gp87a")
-spike_count = 7
+spike_count = 6
 
 [node name="Spikes28" parent="PastaSpikes" unique_id=1121144369 instance=ExtResource("6_qyef2")]
 position = Vector2(216, 182)
@@ -494,10 +494,10 @@ rotation = 3.1415927
 spike_texture = ExtResource("7_gp87a")
 
 [node name="Spikes60" parent="PastaSpikes" unique_id=742724241 instance=ExtResource("6_qyef2")]
-position = Vector2(310, 284)
+position = Vector2(310, 288)
 rotation = -1.5707964
 spike_texture = ExtResource("7_gp87a")
-spike_count = 9
+spike_count = 8
 
 [node name="Spikes61" parent="PastaSpikes" unique_id=7936406 instance=ExtResource("6_qyef2")]
 position = Vector2(178, 296)
