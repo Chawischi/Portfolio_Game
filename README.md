@@ -25,6 +25,21 @@ Como o caminho oficial está bloqueado, Eugene não tem escolha — terá que ir
 
 ---
 
+## 🧑‍🏫 Para avaliadores
+
+Terminar o jogo leva um tempo. Se quiser ver todas as fases e os dois finais sem jogar tudo, há uma **versão de demonstração** com atalhos de teclado, nos [Releases do GitHub](https://github.com/Chawischi/Portfolio_Game/releases) (arquivo `v1.0.1-demo`). É o mesmo jogo da v1.0.1, com apenas dois atalhos a mais. A versão oficial, sem atalhos, é a do link acima.
+
+| Tecla | O que faz |
+|---|---|
+| **F1** | Pula para a próxima fase. Na Fase 5, leva ao último trecho antes da cena final |
+| **F2** | Dá ao Eugene as 5 flores |
+
+**Como ver os dois finais**
+- **Final bom:** aperte **F2** (5 flores) antes de entrar na caminhada final da Fase 5.
+- **Final trágico:** não aperte F2 (ou tenha menos de 5 flores) e faça a mesma caminhada.
+
+---
+
 ## 🎮 Sobre o jogo
 
 O jogo é **divertido primeiro**. Pular, dar dash, fazer wall jump e escalar paredes com precisão é o coração da experiência. A narrativa emocional entra pelas beiradas — nas flores que Eugene coleta pelo caminho e nos **sonhos que ele tem nos checkpoints**, onde ouve a voz de Liliana.
